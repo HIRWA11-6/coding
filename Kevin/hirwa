@@ -1,0 +1,9 @@
+#!/bin/bash
+# My second script 
+POEM="In realms where stars their vigil keep,
+Where whispers dance in shadows deep,
+There blooms a tale of hearts entwined,
+In verses sweet, two souls defined."
+echo "$POEM"
+echo "$POEM"
+echo "$POEM"
