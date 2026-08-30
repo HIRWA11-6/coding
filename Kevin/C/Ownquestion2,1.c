@@ -1,5 +1,5 @@
-/**
- * C program  to find diameter, circumference and area of circle using PI constant
+/n
+  C prograt status     to find diameter, circumference and area of circle using PI constant
  */
 #include <stdio.h>
 #include<math.h> // used for M_PI
